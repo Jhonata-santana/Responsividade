@@ -1,0 +1,59 @@
+body{
+    padding-top:70px;
+}
+
+.banner{
+    background:url('https://picsum.photos/1200/500');
+    background-size:cover;
+    padding:120px 20px;
+}
+
+.card{
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.destaque{
+    transition:0.4s;
+}
+
+.destaque:hover{
+    transform:translateY(-10px);
+}
+
+.dark-mode{
+    background:#121212;
+    color:white;
+}
+
+.dark-mode .card{
+    background:#222;
+    color:white;
+}
+
+.dark-mode .navbar{
+    background:black !important;
+}
+
+#topo{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+}
+
+@media(max-width:768px){
+
+.banner{
+    background:#0d6efd;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.banner h1{
+    font-size:28px;
+}
+
+}
